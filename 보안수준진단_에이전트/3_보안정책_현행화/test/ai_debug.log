@@ -1,0 +1,133 @@
+2026-06-11 23:33:03,777 - DEBUG - [시스템 보안 정책] AI 요청 시작 (유형: policy)
+2026-06-11 23:33:05,853 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-a20d1b72-89ba-4404-8c58-79c7d8b9e2d9', 'security': {'bearer_auth': True}, 'content': None, 'json_data': {'messages': [{'role': 'user', 'content': '\n당신은 금융보안 전문가입니다. 다음 증적자료를 생성해주세요.\n\n**기본 정보:**\n- 증적자료: 시스템 보안 정책\n- 회사명: 행운은행\n- 회사유형: 은행 (소규모 기관으로 3-5개 부서, 간단한 구조)\n- 직원규모: 200명\n- 기준날짜: 2026-06-11\n\n**회사 유형 특성:**\n- 주요 용어: 거래, 송금, 계좌, 환전, 금리, 대출\n- 주요 역할: 계좌담당자, 거래팀장, 환전담당\n- 관련 시스템: 계좌관리시스템, 거래시스템, 환전시스템\n\n**[정책/방침 문서 형식]**\n최적 파일형식: Word (.docx)\n\n구조 요구사항:\n1. 개요/목표\n2. 정책 내용 (3-5개 항목)\n3. 시행 기준\n4. 책임자/역할\n5. 검토 주기\n\n데이터량: 약 3페이지 분량의 정책 문서\n\n\n다음 JSON 형식으로만 반환 (설명이나 코멘트 제외):\n{\n  "file_format": "xlsx or docx or pdf or md",\n  "data": {\n    "columns": ["컬럼1", "컬럼2", ...],\n    "rows": [["값1", "값2", ...], ...]\n    또는\n    "title": "제목",\n    "organization": "회사명",\n    "sections": {\n      "섹션1": "내용...",\n      "섹션2": "내용..."\n    }\n  }\n}\n'}], 'model': 'gpt-3.5-turbo', 'max_tokens': 4000}}
+2026-06-11 23:33:06,230 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2026-06-11 23:33:06,232 - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-06-11 23:33:06,338 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000016A9E2C2510>
+2026-06-11 23:33:06,339 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000016A9D6DF750> server_hostname='api.openai.com' timeout=5.0
+2026-06-11 23:33:06,364 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000016A9E0A79D0>
+2026-06-11 23:33:06,365 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-06-11 23:33:06,366 - DEBUG - send_request_headers.complete
+2026-06-11 23:33:06,366 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-06-11 23:33:06,367 - DEBUG - send_request_body.complete
+2026-06-11 23:33:06,367 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-06-11 23:33:06,639 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 403, b'Forbidden', [(b'Date', b'Thu, 11 Jun 2026 14:33:06 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'set-cookie', b'__cf_bm=WKOV4Jlj9RuXq.m_yDmJo0268cqCyi7yynD2vPfs3s0-1781188386.1884086-1.0.1.1-NHsS.hQnVeazapkFN2JEliQ5l2twnN6wUSgNBye2NxlgKIdpOMk.TH8.uwTurRpmN6PEdMgi2fWLFbTeMkVexaivPWfc2Mx1aFMzwsLUcmwapFGsZf5NijMsxiMhfrdV; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 15:03:06 GMT'), (b'set-cookie', b'_cfuvid=qkpGAQv2wla65HknPXxo_fXCkN5MSkbr4e1Gh4_I944-1781188386.1884086-1.0.1.1-Q5uJstUJdWMYIdx4eVfToDqikJM0fWJwwDNgswUyEbg; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com'), (b'CF-Ray', b'a0a15435aea7ea27-ICN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'X-Content-Type-Options', b'nosniff'), (b'x-openai-proxy-wasm', b'v0.1'), (b'x-request-id', b'req_fd52973f6feb4cf784200e3e45715cf2'), (b'Content-Encoding', b'br'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-06-11 23:33:06,642 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-06-11 23:33:06,643 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-06-11 23:33:06,644 - DEBUG - receive_response_body.complete
+2026-06-11 23:33:06,645 - DEBUG - response_closed.started
+2026-06-11 23:33:06,645 - DEBUG - response_closed.complete
+2026-06-11 23:33:06,646 - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "403 Forbidden" Headers([('date', 'Thu, 11 Jun 2026 14:33:06 GMT'), ('content-type', 'application/json; charset=utf-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('set-cookie', '__cf_bm=WKOV4Jlj9RuXq.m_yDmJo0268cqCyi7yynD2vPfs3s0-1781188386.1884086-1.0.1.1-NHsS.hQnVeazapkFN2JEliQ5l2twnN6wUSgNBye2NxlgKIdpOMk.TH8.uwTurRpmN6PEdMgi2fWLFbTeMkVexaivPWfc2Mx1aFMzwsLUcmwapFGsZf5NijMsxiMhfrdV; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 15:03:06 GMT'), ('set-cookie', '_cfuvid=qkpGAQv2wla65HknPXxo_fXCkN5MSkbr4e1Gh4_I944-1781188386.1884086-1.0.1.1-Q5uJstUJdWMYIdx4eVfToDqikJM0fWJwwDNgswUyEbg; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com'), ('cf-ray', 'a0a15435aea7ea27-ICN'), ('cf-cache-status', 'DYNAMIC'), ('server', 'cloudflare'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('vary', 'Origin'), ('access-control-expose-headers', 'CF-Ray'), ('access-control-expose-headers', 'CF-Ray'), ('x-content-type-options', 'nosniff'), ('x-openai-proxy-wasm', 'v0.1'), ('x-request-id', 'req_fd52973f6feb4cf784200e3e45715cf2'), ('content-encoding', 'br'), ('alt-svc', 'h3=":443"; ma=86400')])
+2026-06-11 23:33:06,647 - DEBUG - request_id: req_fd52973f6feb4cf784200e3e45715cf2
+2026-06-11 23:33:06,648 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\Users\yljd8\miniconda3\Lib\site-packages\openai\_base_client.py", line 1085, in request
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\yljd8\miniconda3\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 23:33:06,659 - DEBUG - Not retrying
+2026-06-11 23:33:06,660 - DEBUG - Re-raising status error
+2026-06-11 23:33:06,661 - ERROR - [시스템 보안 정책] AI 호출 실패: Error code: 403 - {'error': {'message': 'Project `proj_78buLJZHwBmvZAxwP7Xm19tv` does not have access to model `gpt-3.5-turbo`', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+2026-06-11 23:33:06,848 - DEBUG - close.started
+2026-06-11 23:33:06,850 - DEBUG - close.complete
+2026-06-11 23:40:02,343 - DEBUG - [시스템 보안 정책] AI 요청 시작 (유형: policy)
+2026-06-11 23:40:04,017 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-a340f5fa-6d0c-401e-97ae-629d7fcd5482', 'security': {'bearer_auth': True}, 'content': None, 'json_data': {'messages': [{'role': 'user', 'content': '\n당신은 금융보안 전문가입니다. 다음 증적자료를 생성해주세요.\n\n**기본 정보:**\n- 증적자료: 시스템 보안 정책\n- 회사명: 행운은행\n- 회사유형: 은행 (소규모 기관으로 3-5개 부서, 간단한 구조)\n- 직원규모: 200명\n- 기준날짜: 2026-06-11\n\n**회사 유형 특성:**\n- 주요 용어: 거래, 송금, 계좌, 환전, 금리, 대출\n- 주요 역할: 계좌담당자, 거래팀장, 환전담당\n- 관련 시스템: 계좌관리시스템, 거래시스템, 환전시스템\n\n**[정책/방침 문서 형식]**\n최적 파일형식: Word (.docx)\n\n구조 요구사항:\n1. 개요/목표\n2. 정책 내용 (3-5개 항목)\n3. 시행 기준\n4. 책임자/역할\n5. 검토 주기\n\n데이터량: 약 3페이지 분량의 정책 문서\n\n\n다음 JSON 형식으로만 반환 (설명이나 코멘트 제외):\n{\n  "file_format": "xlsx or docx or pdf or md",\n  "data": {\n    "columns": ["컬럼1", "컬럼2", ...],\n    "rows": [["값1", "값2", ...], ...]\n    또는\n    "title": "제목",\n    "organization": "회사명",\n    "sections": {\n      "섹션1": "내용...",\n      "섹션2": "내용..."\n    }\n  }\n}\n'}], 'model': 'gpt-4o-mini', 'max_tokens': 4000}}
+2026-06-11 23:40:04,319 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2026-06-11 23:40:04,320 - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-06-11 23:40:04,424 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000206EA262510>
+2026-06-11 23:40:04,424 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000206E967B7F0> server_hostname='api.openai.com' timeout=5.0
+2026-06-11 23:40:04,465 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000206EA0479D0>
+2026-06-11 23:40:04,465 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-06-11 23:40:04,467 - DEBUG - send_request_headers.complete
+2026-06-11 23:40:04,467 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-06-11 23:40:04,468 - DEBUG - send_request_body.complete
+2026-06-11 23:40:04,468 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-06-11 23:40:04,743 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 403, b'Forbidden', [(b'Date', b'Thu, 11 Jun 2026 14:40:04 GMT'), (b'Content-Type', b'application/json; charset=utf-8'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'set-cookie', b'__cf_bm=EyXh4vEO43piB2ATWBZUoJfMBp_LORP1Ot0OaIJnyr4-1781188804.2861357-1.0.1.1-CnglUwuNrPfQ.tz81.FBjc1ZrOvBkf9b2M011JIBhiCy66ndfaTxMG7rNwKSFrDOZZ6pVeFhclugKJtjL7c86_0abPlncWNnPtysT2A3E79RH3Ep5cD9iAwi07FCKUEs; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 15:10:04 GMT'), (b'set-cookie', b'_cfuvid=Opb2rCz2W7fs6fz4zuL5his13IDuQV0LbAvcFEUknDs-1781188804.2861357-1.0.1.1-sIP.2XKrBpIQ7upuGQU4oiZe7fF24acadSX4BtVyz0E; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com'), (b'CF-Ray', b'a0a15e6ac989aa7d-ICN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'Vary', b'Origin'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'X-Content-Type-Options', b'nosniff'), (b'x-openai-proxy-wasm', b'v0.1'), (b'x-request-id', b'req_a7f4832e6911496fb70faa7fdea9e05f'), (b'Content-Encoding', b'br'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-06-11 23:40:04,747 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-06-11 23:40:04,747 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-06-11 23:40:04,749 - DEBUG - receive_response_body.complete
+2026-06-11 23:40:04,749 - DEBUG - response_closed.started
+2026-06-11 23:40:04,750 - DEBUG - response_closed.complete
+2026-06-11 23:40:04,751 - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "403 Forbidden" Headers([('date', 'Thu, 11 Jun 2026 14:40:04 GMT'), ('content-type', 'application/json; charset=utf-8'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('set-cookie', '__cf_bm=EyXh4vEO43piB2ATWBZUoJfMBp_LORP1Ot0OaIJnyr4-1781188804.2861357-1.0.1.1-CnglUwuNrPfQ.tz81.FBjc1ZrOvBkf9b2M011JIBhiCy66ndfaTxMG7rNwKSFrDOZZ6pVeFhclugKJtjL7c86_0abPlncWNnPtysT2A3E79RH3Ep5cD9iAwi07FCKUEs; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 15:10:04 GMT'), ('set-cookie', '_cfuvid=Opb2rCz2W7fs6fz4zuL5his13IDuQV0LbAvcFEUknDs-1781188804.2861357-1.0.1.1-sIP.2XKrBpIQ7upuGQU4oiZe7fF24acadSX4BtVyz0E; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com'), ('cf-ray', 'a0a15e6ac989aa7d-ICN'), ('cf-cache-status', 'DYNAMIC'), ('server', 'cloudflare'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('vary', 'Origin'), ('access-control-expose-headers', 'CF-Ray'), ('access-control-expose-headers', 'CF-Ray'), ('x-content-type-options', 'nosniff'), ('x-openai-proxy-wasm', 'v0.1'), ('x-request-id', 'req_a7f4832e6911496fb70faa7fdea9e05f'), ('content-encoding', 'br'), ('alt-svc', 'h3=":443"; ma=86400')])
+2026-06-11 23:40:04,752 - DEBUG - request_id: req_a7f4832e6911496fb70faa7fdea9e05f
+2026-06-11 23:40:04,752 - DEBUG - Encountered httpx.HTTPStatusError
+Traceback (most recent call last):
+  File "C:\Users\yljd8\miniconda3\Lib\site-packages\openai\_base_client.py", line 1085, in request
+    response.raise_for_status()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\yljd8\miniconda3\Lib\site-packages\httpx\_models.py", line 829, in raise_for_status
+    raise HTTPStatusError(message, request=request, response=self)
+httpx.HTTPStatusError: Client error '403 Forbidden' for url 'https://api.openai.com/v1/chat/completions'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403
+2026-06-11 23:40:04,763 - DEBUG - Not retrying
+2026-06-11 23:40:04,763 - DEBUG - Re-raising status error
+2026-06-11 23:40:04,765 - ERROR - [시스템 보안 정책] AI 호출 실패: Error code: 403 - {'error': {'message': 'Project `proj_78buLJZHwBmvZAxwP7Xm19tv` does not have access to model `gpt-4o-mini`', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+2026-06-11 23:40:04,976 - DEBUG - close.started
+2026-06-11 23:40:04,977 - DEBUG - close.complete
+2026-06-12 00:40:14,014 - DEBUG - [DB 접근 로그] AI 요청 시작
+2026-06-12 00:40:15,887 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-1503ef98-715a-428c-aec6-bb0dfc6cd9ff', 'security': {'bearer_auth': True}, 'content': None, 'json_data': {'messages': [{'role': 'user', 'content': '\n당신은 금융보안 전문가입니다. 다음 증적자료를 생성해주세요.\n\n**기본 정보:**\n- 증적자료: DB 접근 로그\n- 회사명: 행운은행\n- 회사유형: 은행\n- 직원규모: 200명 (조직: 본점: 160명, 전산팀: 40명)\n- 기준날짜: 2026-06-11\n- 사원 ID 형식: 26[5자리 랜덤숫자] (예: 2601234, 2656789)\n\n**회사 특성:**\n- 주요 용어: 거래, 송금, 계좌, 환전, 금리, 대출, 여신, 수신\n- 주요 역할: 거래담당자, 거래팀장, 환전담당, 여신심사자\n- 관련 시스템: 계좌관리시스템, 거래시스템, 환전시스템, 여신시스템, 고객관리시스템\n\n**[로그/기록 형식 (DB 포함) - Excel]**\n필수 컬럼: 순번, 시간, DB명, 사원ID, 쿼리타입, 대상테이블, 결과, 비고\n- 총 200행 이상의 데이터\n- DB명: MAIN_DB, USER_DB, LOG_DB, BACKUP_DB, ANALYTICS_DB, REPORT_DB\n- 쿼리타입: SELECT, INSERT, UPDATE, DELETE, EXECUTE 등\n- 대상테이블: 고객테이블, 거래테이블, 계좌테이블, 관리자테이블 등\n\nJSON 응답 형식:\n{\n  "file_format": "xlsx",\n  "data": {\n    "columns": ["순번", "시간", "DB명", "사원ID", "쿼리타입", "대상테이블", "결과", "비고"],\n    "rows": [[1, "2026-06-11 10:00:00", "MAIN_DB", "2601234", "SELECT", "고객테이블", "성공", "조회"], ...]\n  }\n}\n'}], 'model': 'gpt-4.1-mini', 'max_tokens': 4000}}
+2026-06-12 00:40:16,568 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2026-06-12 00:40:16,569 - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-06-12 00:40:16,673 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x0000021239402900>
+2026-06-12 00:40:16,674 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x0000021238830190> server_hostname='api.openai.com' timeout=5.0
+2026-06-12 00:40:16,698 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000212391DBD90>
+2026-06-12 00:40:16,698 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-06-12 00:40:16,699 - DEBUG - send_request_headers.complete
+2026-06-12 00:40:16,700 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-06-12 00:40:16,700 - DEBUG - send_request_body.complete
+2026-06-12 00:40:16,700 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-06-12 00:40:23,464 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Thu, 11 Jun 2026 15:40:23 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a0a1b69b0a55ea03-ICN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'datumo-safety'), (b'openai-processing-ms', b'6314'), (b'openai-project', b'proj_78buLJZHwBmvZAxwP7Xm19tv'), (b'openai-version', b'2020-10-01'), (b'x-openai-proxy-wasm', b'v0.1'), (b'x-ratelimit-limit-requests', b'30000'), (b'x-ratelimit-limit-tokens', b'150000000'), (b'x-ratelimit-remaining-requests', b'29999'), (b'x-ratelimit-remaining-tokens', b'149999662'), (b'x-ratelimit-reset-requests', b'2ms'), (b'x-ratelimit-reset-tokens', b'0s'), (b'x-request-id', b'req_666c369c075a45348637e2e89d50300b'), (b'set-cookie', b'__cf_bm=EgGrfq1JUTLsKkCWyMEq6Ruo9cc05k6qLm29HE_BVks-1781192416.485518-1.0.1.1-kiKMEHeciDONLZQ1A_OvwrcTmZsdhlCg0heBn6aykRYQORwjRrOJXu6cmwrndVKU3V88eyxeX_vKGVmkjVql4K2RZHvBmnIYvFmQu9ozS.lCIFDL1GCIMnpzTFu3IFlc; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 16:10:23 GMT'), (b'Content-Encoding', b'br'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-06-12 00:40:23,468 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-12 00:40:23,469 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-06-12 00:40:23,471 - DEBUG - receive_response_body.complete
+2026-06-12 00:40:23,472 - DEBUG - response_closed.started
+2026-06-12 00:40:23,473 - DEBUG - response_closed.complete
+2026-06-12 00:40:23,473 - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "200 OK" Headers([('date', 'Thu, 11 Jun 2026 15:40:23 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('cf-ray', 'a0a1b69b0a55ea03-ICN'), ('cf-cache-status', 'DYNAMIC'), ('server', 'cloudflare'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('x-content-type-options', 'nosniff'), ('access-control-expose-headers', 'X-Request-ID'), ('access-control-expose-headers', 'CF-Ray'), ('access-control-expose-headers', 'CF-Ray'), ('openai-organization', 'datumo-safety'), ('openai-processing-ms', '6314'), ('openai-project', 'proj_78buLJZHwBmvZAxwP7Xm19tv'), ('openai-version', '2020-10-01'), ('x-openai-proxy-wasm', 'v0.1'), ('x-ratelimit-limit-requests', '30000'), ('x-ratelimit-limit-tokens', '150000000'), ('x-ratelimit-remaining-requests', '29999'), ('x-ratelimit-remaining-tokens', '149999662'), ('x-ratelimit-reset-requests', '2ms'), ('x-ratelimit-reset-tokens', '0s'), ('x-request-id', 'req_666c369c075a45348637e2e89d50300b'), ('set-cookie', '__cf_bm=EgGrfq1JUTLsKkCWyMEq6Ruo9cc05k6qLm29HE_BVks-1781192416.485518-1.0.1.1-kiKMEHeciDONLZQ1A_OvwrcTmZsdhlCg0heBn6aykRYQORwjRrOJXu6cmwrndVKU3V88eyxeX_vKGVmkjVql4K2RZHvBmnIYvFmQu9ozS.lCIFDL1GCIMnpzTFu3IFlc; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 16:10:23 GMT'), ('content-encoding', 'br'), ('alt-svc', 'h3=":443"; ma=86400')])
+2026-06-12 00:40:23,475 - DEBUG - request_id: req_666c369c075a45348637e2e89d50300b
+2026-06-12 00:40:23,530 - DEBUG - [DB 접근 로그] AI 응답: {
+  "file_format": "xlsx",
+  "data": {
+    "columns": ["순번", "시간", "DB명", "사원ID", "쿼리타입", "대상테이블", "결과", "비고"],
+    "rows": [
+      [1, "2026-06-11 08:01:05", "MAIN_DB", "2604571", "SELECT", "계좌테이블", "성공", "계좌정보조회"],
+      [2, "2026-06-11 08:03:47", "USER_DB", "2658120", "UPDATE", "고객테이블", "성공", "고객정보수정"],
+      [3, "2026-06-11 08:05:12", "MAIN_DB", "2603402", "INSERT", "거래테이블", "성공", "신규거래등록"],
+      [4, "2026-06-11 08:07:33", "MAIN_DB", "2609004", "SELECT", "대출테이블", "성공", "대출심사조회"],
+      [5, ...
+2026-06-12 00:40:23,532 - ERROR - [DB 접근 로그] JSON 파싱 오류: Expecting value: line 16 column 7 (char 1059)
+2026-06-12 00:40:23,820 - DEBUG - close.started
+2026-06-12 00:40:23,822 - DEBUG - close.complete
+2026-06-12 00:42:19,187 - DEBUG - [DB 접근 로그] AI 요청 시작
+2026-06-12 00:42:20,606 - DEBUG - Request options: {'method': 'post', 'url': '/chat/completions', 'files': None, 'idempotency_key': 'stainless-python-retry-4789513c-9324-4d79-9078-d6be4639cb02', 'security': {'bearer_auth': True}, 'content': None, 'json_data': {'messages': [{'role': 'user', 'content': '\n당신은 금융보안 전문가입니다. 다음 증적자료를 생성해주세요.\n\n**기본 정보:**\n- 증적자료: DB 접근 로그\n- 회사명: 행운은행\n- 회사유형: 은행\n- 직원규모: 200명 (조직: 본점: 160명, 전산팀: 40명)\n- 기준날짜: 2026-06-11\n- 사원 ID 형식: 26[5자리 랜덤숫자] (예: 2601234, 2656789)\n\n**회사 특성:**\n- 주요 용어: 거래, 송금, 계좌, 환전, 금리, 대출, 여신, 수신\n- 주요 역할: 거래담당자, 거래팀장, 환전담당, 여신심사자\n- 관련 시스템: 계좌관리시스템, 거래시스템, 환전시스템, 여신시스템, 고객관리시스템\n\n**[로그/기록 형식 (DB 포함) - Excel]**\n필수 컬럼: 순번, 시간, DB명, 사원ID, 쿼리타입, 대상테이블, 결과, 비고\n- 정확히 50행의 데이터\n- DB명: MAIN_DB, USER_DB, LOG_DB, BACKUP_DB, ANALYTICS_DB, REPORT_DB\n- 쿼리타입: SELECT, INSERT, UPDATE, DELETE, EXECUTE 등\n- 대상테이블: 고객테이블, 거래테이블, 계좌테이블, 관리자테이블 등\n\nJSON 응답 형식:\n{\n  "file_format": "xlsx",\n  "data": {\n    "columns": ["순번", "시간", "DB명", "사원ID", "쿼리타입", "대상테이블", "결과", "비고"],\n    "rows": [[1, "2026-06-11 10:00:00", "MAIN_DB", "2601234", "SELECT", "고객테이블", "성공", "조회"], ...]\n  }\n}\n'}], 'model': 'gpt-4.1-mini', 'max_tokens': 4000}}
+2026-06-12 00:42:20,990 - DEBUG - Sending HTTP Request: POST https://api.openai.com/v1/chat/completions
+2026-06-12 00:42:20,991 - DEBUG - connect_tcp.started host='api.openai.com' port=443 local_address=None timeout=5.0 socket_options=None
+2026-06-12 00:42:21,044 - DEBUG - connect_tcp.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000188CBB9A900>
+2026-06-12 00:42:21,044 - DEBUG - start_tls.started ssl_context=<ssl.SSLContext object at 0x00000188CAFD4370> server_hostname='api.openai.com' timeout=5.0
+2026-06-12 00:42:21,067 - DEBUG - start_tls.complete return_value=<httpcore._backends.sync.SyncStream object at 0x00000188CB97BED0>
+2026-06-12 00:42:21,068 - DEBUG - send_request_headers.started request=<Request [b'POST']>
+2026-06-12 00:42:21,069 - DEBUG - send_request_headers.complete
+2026-06-12 00:42:21,069 - DEBUG - send_request_body.started request=<Request [b'POST']>
+2026-06-12 00:42:21,070 - DEBUG - send_request_body.complete
+2026-06-12 00:42:21,070 - DEBUG - receive_response_headers.started request=<Request [b'POST']>
+2026-06-12 00:42:53,026 - DEBUG - receive_response_headers.complete return_value=(b'HTTP/1.1', 200, b'OK', [(b'Date', b'Thu, 11 Jun 2026 15:42:52 GMT'), (b'Content-Type', b'application/json'), (b'Transfer-Encoding', b'chunked'), (b'Connection', b'keep-alive'), (b'CF-Ray', b'a0a1b9a45c98ea24-ICN'), (b'CF-Cache-Status', b'DYNAMIC'), (b'Server', b'cloudflare'), (b'Strict-Transport-Security', b'max-age=31536000; includeSubDomains; preload'), (b'X-Content-Type-Options', b'nosniff'), (b'access-control-expose-headers', b'X-Request-ID'), (b'access-control-expose-headers', b'CF-Ray'), (b'Access-Control-Expose-Headers', b'CF-Ray'), (b'openai-organization', b'datumo-safety'), (b'openai-processing-ms', b'31127'), (b'openai-project', b'proj_78buLJZHwBmvZAxwP7Xm19tv'), (b'openai-version', b'2020-10-01'), (b'x-openai-proxy-wasm', b'v0.1'), (b'x-ratelimit-limit-requests', b'30000'), (b'x-ratelimit-limit-tokens', b'150000000'), (b'x-ratelimit-remaining-requests', b'29999'), (b'x-ratelimit-remaining-tokens', b'149999662'), (b'x-ratelimit-reset-requests', b'2ms'), (b'x-ratelimit-reset-tokens', b'0s'), (b'x-request-id', b'req_d57bd66597c240faa22c893cd42d8200'), (b'set-cookie', b'__cf_bm=CnLqT50nqsPMnjGtr0p_t3icrgbmQTljtLjlbHRhDq8-1781192540.8550692-1.0.1.1-CUkB5cKrnhpakJHx2NNvBPhHRPK5NZa_.G30v1xMNJe3Gl8pUK20pBsWgIoNLzyDnAKySMPB2qmBFGqeqj0mcDaRN_Gh8Ic3zBibSoB2nJFmhEDiX9d2gXNp.PDFxK0g; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 16:12:52 GMT'), (b'Content-Encoding', b'br'), (b'alt-svc', b'h3=":443"; ma=86400')])
+2026-06-12 00:42:53,031 - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2026-06-12 00:42:53,032 - DEBUG - receive_response_body.started request=<Request [b'POST']>
+2026-06-12 00:42:53,034 - DEBUG - receive_response_body.complete
+2026-06-12 00:42:53,035 - DEBUG - response_closed.started
+2026-06-12 00:42:53,036 - DEBUG - response_closed.complete
+2026-06-12 00:42:53,037 - DEBUG - HTTP Response: POST https://api.openai.com/v1/chat/completions "200 OK" Headers([('date', 'Thu, 11 Jun 2026 15:42:52 GMT'), ('content-type', 'application/json'), ('transfer-encoding', 'chunked'), ('connection', 'keep-alive'), ('cf-ray', 'a0a1b9a45c98ea24-ICN'), ('cf-cache-status', 'DYNAMIC'), ('server', 'cloudflare'), ('strict-transport-security', 'max-age=31536000; includeSubDomains; preload'), ('x-content-type-options', 'nosniff'), ('access-control-expose-headers', 'X-Request-ID'), ('access-control-expose-headers', 'CF-Ray'), ('access-control-expose-headers', 'CF-Ray'), ('openai-organization', 'datumo-safety'), ('openai-processing-ms', '31127'), ('openai-project', 'proj_78buLJZHwBmvZAxwP7Xm19tv'), ('openai-version', '2020-10-01'), ('x-openai-proxy-wasm', 'v0.1'), ('x-ratelimit-limit-requests', '30000'), ('x-ratelimit-limit-tokens', '150000000'), ('x-ratelimit-remaining-requests', '29999'), ('x-ratelimit-remaining-tokens', '149999662'), ('x-ratelimit-reset-requests', '2ms'), ('x-ratelimit-reset-tokens', '0s'), ('x-request-id', 'req_d57bd66597c240faa22c893cd42d8200'), ('set-cookie', '__cf_bm=CnLqT50nqsPMnjGtr0p_t3icrgbmQTljtLjlbHRhDq8-1781192540.8550692-1.0.1.1-CUkB5cKrnhpakJHx2NNvBPhHRPK5NZa_.G30v1xMNJe3Gl8pUK20pBsWgIoNLzyDnAKySMPB2qmBFGqeqj0mcDaRN_Gh8Ic3zBibSoB2nJFmhEDiX9d2gXNp.PDFxK0g; HttpOnly; SameSite=None; Secure; Path=/; Domain=api.openai.com; Expires=Thu, 11 Jun 2026 16:12:52 GMT'), ('content-encoding', 'br'), ('alt-svc', 'h3=":443"; ma=86400')])
+2026-06-12 00:42:53,038 - DEBUG - request_id: req_d57bd66597c240faa22c893cd42d8200
+2026-06-12 00:42:53,083 - DEBUG - [DB 접근 로그] AI 응답: {
+  "file_format": "xlsx",
+  "data": {
+    "columns": ["순번", "시간", "DB명", "사원ID", "쿼리타입", "대상테이블", "결과", "비고"],
+    "rows": [
+      [1, "2026-06-11 08:00:12", "MAIN_DB", "2603456", "SELECT", "고객테이블", "성공", "거래담당자 조회"],
+      [2, "2026-06-11 08:02:45", "USER_DB", "2607890", "INSERT", "계좌테이블", "성공", "신규 계좌 등록"],
+      [3, "2026-06-11 08:05:30", "MAIN_DB", "2601122", "UPDATE", "거래테이블", "성공", "송금 거래 업데이트"],
+      [4, "2026-06-11 08:10:27", "LOG_DB", "2654321", "INSERT", "관리자테이블", "성공", "관리자 로그인 기록"]...
+2026-06-12 00:42:53,085 - DEBUG - [DB 접근 로그] 파싱 성공. 파일형식: xlsx
+2026-06-12 00:42:53,329 - DEBUG - close.started
+2026-06-12 00:42:53,332 - DEBUG - close.complete

@@ -1,0 +1,6 @@
+openpyxl>=3.1
+PyYAML>=6.0
+openai>=2.0
+python-dotenv>=1.0
+pdfplumber>=0.11
+python-docx>=1.1   # WORD(.docx) 증빙 로더

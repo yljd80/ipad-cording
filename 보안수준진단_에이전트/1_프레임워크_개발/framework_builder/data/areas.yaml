@@ -1,0 +1,15 @@
+# 보안영역 분류표 — 추출 시 모델이 각 점검사항을 name 중 하나로 분류한다.
+# code: 점검사항 ID 접두(영역기반 ID). 해당 없으면 '기타'(ET).
+- { code: AC, name: 시스템 접근통제 및 계정관리 }
+- { code: NW, name: 망분리·네트워크 보안 }
+- { code: CR, name: 암호화 및 키 관리 }
+- { code: EM, name: 단말기·보조기억매체 보안 }
+- { code: PH, name: 물리보안·보호구역 }
+- { code: GV, name: 정보보호 거버넌스·조직 }
+- { code: HR, name: 인적보안·자산관리 }
+- { code: TP, name: 제3자·외주 위험관리 }
+- { code: SD, name: 시스템 개발·변경 보안(SDLC) }
+- { code: OP, name: 운영보안(패치·백업·악성코드·취약점) }
+- { code: DR, name: 장애·재해복구(BCP/DRP) }
+- { code: IR, name: 침해사고 대응·로그 모니터링 }
+- { code: ET, name: 기타 }
